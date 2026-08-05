@@ -1,0 +1,51 @@
+🧠 Why This Is Important
+
+Without Webhooks:
+Payment Completed
+      │
+      ▼
+Application doesn't know
+
+Your application must constantly poll another API.
+
+With Webhooks:
+Stripe / GitHub / Shopify
+           │
+ Sends HTTP POST Event
+           ▼
+Webhook Service
+           │
+Verify Signature
+           │
+Process Event
+           ▼
+Database / Queue
+
+Benefits:
+✅ Real-time event processing
+✅ No polling required
+✅ Secure event verification
+✅ Easy third-party integrations
+✅ Asynchronous processing
+
+Used By:
+Stripe
+GitHub
+Razorpay
+Shopify
+Slack
+
+🛠 Tech Stack
+Python
+Flask
+HMAC
+SQLite
+SQLAlchemy
+
+📂 Project Structure
+webhook-processing-service/
+│
+├── app.py
+├── models.py
+├── requirements.txt
+└── README.md
